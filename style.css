@@ -1,0 +1,59 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: #e7f5f5;
+      padding: 10px;
+}
+
+form {
+    
+    padding: 20px;
+    border-radius: 5px;
+   
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    
+}
+
+div  h1{
+    
+    color: rgb(2, 34, 24);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+    padding: 10px;
+}
+div {
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: rgb(193, 233, 220);
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background: #5cb85c;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #4cae4c;
+}
